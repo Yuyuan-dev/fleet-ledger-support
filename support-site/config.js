@@ -8,7 +8,7 @@ window.supportSiteConfig = {
   companyEmail: 'developer@yuyuan.net.cn',
   supportEmailSubject: '机账通｜支持与反馈',
   supportSiteUrl: './',
-  privacyPolicyUrl: './privacy-v14.html',
+  privacyPolicyUrl: './privacy-v15.html',
   termsOfServiceUrl: './terms.html',
   douyinDisplayName: '码上开挖',
   douyinHandle: '@码上开挖',
